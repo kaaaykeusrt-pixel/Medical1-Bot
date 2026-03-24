@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+PyMuPDF
+deep-translator
+python-docx
+flask
+requests
